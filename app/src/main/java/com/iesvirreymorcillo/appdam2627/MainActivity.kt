@@ -19,6 +19,16 @@ import com.iesvirreymorcillo.appdam2627.Componentes.Estados.MyStateHoisting0
 import com.iesvirreymorcillo.appdam2627.Componentes.Estados.MyStateHoisting1
 import com.iesvirreymorcillo.appdam2627.Componentes.layouts.Spacer.MySpacer0
 import com.iesvirreymorcillo.appdam2627.Componentes.layouts.Spacer.MySpacer1
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Bloque04.Controles01
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Bloque04.Controles01_1
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Bloque04.Controles02
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Elevacion01
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Elevacion02
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Elevacion02_2
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Elevacion02_3
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Elevacion03
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Elevacion04
+import com.iesvirreymorcillo.appdam2627.Ejercicios.Elevacion05
 import com.iesvirreymorcillo.appdam2627.ui.theme.AppDAM2627Theme
 
 class MainActivity : ComponentActivity() {
@@ -29,8 +39,9 @@ class MainActivity : ComponentActivity() {
             AppDAM2627Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 
-                    MyStateHoisting0(modifier = Modifier.padding(innerPadding).background(color = Color.Cyan))
-                   // MyStateHoisting1(modifier = Modifier.padding(innerPadding).background(color = Color.Cyan))
+                   // MyStateHoisting0(modifier = Modifier.padding(innerPadding).background(color = Color.Cyan))
+                    Controles01_1(modifier = Modifier.padding(innerPadding))
+
 
                 }
             }

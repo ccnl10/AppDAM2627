@@ -4,32 +4,10 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-29T16:42:31.072285100Z">
+        <DropdownSelection timestamp="2026-11-30T12:12:26.596310600Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Medium_Phone_2.avd" />
-            </handle>
-          </Target>
-        </DropdownSelection>
-        <DialogSelection />
-      </SelectionState>
-      <SelectionState runConfigName="MountainImagePreview">
-        <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-29T17:29:57.508111900Z">
-          <Target type="DEFAULT_BOOT">
-            <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Vexia_E2_CLM.avd" />
-            </handle>
-          </Target>
-        </DropdownSelection>
-        <DialogSelection />
-      </SelectionState>
-      <SelectionState runConfigName="FavouriteIconPreview">
-        <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-29T17:29:57.508111900Z">
-          <Target type="DEFAULT_BOOT">
-            <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Vexia_E2_CLM.avd" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
             </handle>
           </Target>
         </DropdownSelection>
@@ -37,32 +15,54 @@
       </SelectionState>
       <SelectionState runConfigName="SizeSelectorPreview">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-29T17:29:57.508111900Z">
+        <DropdownSelection timestamp="2026-11-30T12:32:05.008695600Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Vexia_E2_CLM.avd" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
             </handle>
           </Target>
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="SizeScreenPreview">
+      <SelectionState runConfigName="ToppingsPreview">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-29T17:29:57.508111900Z">
+        <DropdownSelection timestamp="2026-11-30T12:28:23.471077900Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Vexia_E2_CLM.avd" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
             </handle>
           </Target>
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="Controles02Preview">
+      <SelectionState runConfigName="ToppingsSelectAllPreview">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-29T17:29:57.508111900Z">
+        <DropdownSelection timestamp="2026-11-30T10:08:38.994270500Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Vexia_E2_CLM.avd" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
+            </handle>
+          </Target>
+        </DropdownSelection>
+        <DialogSelection />
+      </SelectionState>
+      <SelectionState runConfigName="CheckboxRowPreview">
+        <option name="selectionMode" value="DROPDOWN" />
+        <DropdownSelection timestamp="2026-11-30T12:13:37.295423800Z">
+          <Target type="DEFAULT_BOOT">
+            <handle>
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
+            </handle>
+          </Target>
+        </DropdownSelection>
+        <DialogSelection />
+      </SelectionState>
+      <SelectionState runConfigName="Controles01_1Preview">
+        <option name="selectionMode" value="DROPDOWN" />
+        <DropdownSelection timestamp="2026-11-30T12:12:26.596310600Z">
+          <Target type="DEFAULT_BOOT">
+            <handle>
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
             </handle>
           </Target>
         </DropdownSelection>
