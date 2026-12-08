@@ -13,9 +13,9 @@
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="SizeSelectorPreview">
+      <SelectionState runConfigName="CabeceraPerfilPreview">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-30T12:32:05.008695600Z">
+        <DropdownSelection timestamp="2026-11-30T12:12:26.596310600Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
@@ -24,9 +24,9 @@
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="ToppingsPreview">
+      <SelectionState runConfigName="Controles01Preview">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-30T12:28:23.471077900Z">
+        <DropdownSelection timestamp="2026-11-30T12:12:26.596310600Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
@@ -37,7 +37,7 @@
       </SelectionState>
       <SelectionState runConfigName="ToppingsSelectAllPreview">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-30T10:08:38.994270500Z">
+        <DropdownSelection timestamp="2026-11-30T12:12:26.596310600Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
@@ -46,9 +46,9 @@
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="CheckboxRowPreview">
+      <SelectionState runConfigName="Controles02Preview">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-30T12:13:37.295423800Z">
+        <DropdownSelection timestamp="2026-11-30T12:12:26.596310600Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\ccnl1\.android\avd\Tel_fono_ligero.avd" />
@@ -57,7 +57,7 @@
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="Controles01_1Preview">
+      <SelectionState runConfigName="MyRadioButtonPreview">
         <option name="selectionMode" value="DROPDOWN" />
         <DropdownSelection timestamp="2026-11-30T12:12:26.596310600Z">
           <Target type="DEFAULT_BOOT">

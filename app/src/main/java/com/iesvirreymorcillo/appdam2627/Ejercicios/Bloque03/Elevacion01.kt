@@ -1,5 +1,4 @@
-package com.iesvirreymorcillo.appdam2627.Ejercicios
-
+package com.iesvirreymorcillo.appdam2627.Ejercicios.Bloque03
 
 import androidx.compose.material3.Button
 import androidx.compose.material3.Text
