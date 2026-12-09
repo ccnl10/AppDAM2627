@@ -32,19 +32,19 @@ private val IMAGEN = R.drawable.ic_launcher_foreground
 // - FillBounds: llena toda la caja DEFORMANDO la imagen (se ve estrechada).
 
 @Composable
-fun Controles04(modifier: Modifier = Modifier) {
+fun B4Controles04(modifier: Modifier = Modifier) {
     Row(
         modifier = modifier.padding(16.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        ImagenConModo("Crop", ContentScale.Crop)
-        ImagenConModo("Fit", ContentScale.Fit)
-        ImagenConModo("FillBounds", ContentScale.FillBounds)
+        B4ImagenConModo("Crop", ContentScale.Crop)
+        B4ImagenConModo("Fit", ContentScale.Fit)
+        B4ImagenConModo("FillBounds", ContentScale.FillBounds)
     }
 }
 
 @Composable
-fun ImagenConModo(nombreModo: String, modo: ContentScale, modifier: Modifier = Modifier) {
+fun B4ImagenConModo(nombreModo: String, modo: ContentScale, modifier: Modifier = Modifier) {
     Column(
         modifier = modifier,
         horizontalAlignment = Alignment.CenterHorizontally
@@ -63,8 +63,8 @@ fun ImagenConModo(nombreModo: String, modo: ContentScale, modifier: Modifier = M
 
 @Preview(showBackground = true)
 @Composable
-fun Controles04Preview() {
+fun B4Controles04Preview() {
     AppDAM2627Theme {
-        Controles04()
+        B4Controles04()
     }
 }

@@ -32,18 +32,18 @@ import com.iesvirreymorcillo.appdam2627.ui.theme.AppDAM2627Theme
 
 // CON ESTADO: un estado independiente por producto
 @Composable
-fun Controles06(modifier: Modifier = Modifier) {
+fun B4Controles06(modifier: Modifier = Modifier) {
     var auricularesEnStock by rememberSaveable { mutableStateOf(true) }
     var tecladoEnStock by rememberSaveable { mutableStateOf(false) }
 
     Column(modifier = modifier) {
-        ProductCard(
+        B4ProductCard(
             name = "Auriculares inalámbricos",
             price = "59,99 €",
             inStock = auricularesEnStock,
             onStockChange = { auricularesEnStock = it }
         )
-        ProductCard(
+        B4ProductCard(
             name = "Teclado mecánico",
             price = "89,90 €",
             inStock = tecladoEnStock,
@@ -54,7 +54,7 @@ fun Controles06(modifier: Modifier = Modifier) {
 
 // SIN ESTADO
 @Composable
-fun ProductCard(
+fun B4ProductCard(
     name: String,
     price: String,
     inStock: Boolean,
@@ -89,11 +89,11 @@ fun ProductCard(
 
 @Preview(showBackground = true, heightDp = 800)
 @Composable
-fun Controles06Preview() {
+fun B4Controles06Preview() {
     AppDAM2627Theme {
         Column {
-            ProductCard("Auriculares inalámbricos", "59,99 €", inStock = true, onStockChange = { })
-            ProductCard("Teclado mecánico", "89,90 €", inStock = false, onStockChange = { })
+            B4ProductCard("Auriculares inalámbricos", "59,99 €", inStock = true, onStockChange = { })
+            B4ProductCard("Teclado mecánico", "89,90 €", inStock = false, onStockChange = { })
         }
     }
 }

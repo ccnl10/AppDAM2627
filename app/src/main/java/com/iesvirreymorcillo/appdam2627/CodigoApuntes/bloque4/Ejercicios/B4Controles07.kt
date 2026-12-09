@@ -20,12 +20,12 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.iesvirreymorcillo.appdam2627.ui.theme.AppDAM2627Theme
 
-// Ejercicio 4.7 · Lista de la compra con confirmación (usa ConfirmDialog de Components.kt)
+// Ejercicio 4.7 · Lista de la compra con confirmación (usa ConfirmDialog )
 
 private val elementos = listOf("Leche", "Pan", "Huevos")
 
 @Composable
-fun Controles07(modifier: Modifier = Modifier) {
+fun B4Controles07(modifier: Modifier = Modifier) {
     // Qué elemento espera confirmación (null = ninguno). Sustituye al Boolean showDialog.
     var pendiente by rememberSaveable { mutableStateOf<String?>(null) }
     var eliminado by rememberSaveable { mutableStateOf<String?>(null) }
@@ -50,7 +50,7 @@ fun Controles07(modifier: Modifier = Modifier) {
 
     // El diálogo se muestra mientras haya un elemento pendiente
     pendiente?.let { elemento ->
-        ConfirmDialog(
+        B4ConfirmDialog(
             title = "Eliminar",
             message = "¿Eliminar $elemento?",
             onConfirm = {
@@ -65,8 +65,8 @@ fun Controles07(modifier: Modifier = Modifier) {
 // Preview del diálogo solo
 @Preview(showBackground = true)
 @Composable
-fun Controles07Preview() {
+fun B4Controles07Preview() {
     AppDAM2627Theme {
-        ConfirmDialog(title = "Eliminar", message = "¿Eliminar Pan?", onConfirm = { }, onDismiss = { })
+        B4ConfirmDialog(title = "Eliminar", message = "¿Eliminar Pan?", onConfirm = { }, onDismiss = { })
     }
 }

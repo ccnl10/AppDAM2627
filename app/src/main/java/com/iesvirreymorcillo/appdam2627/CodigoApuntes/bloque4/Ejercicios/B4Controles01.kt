@@ -1,4 +1,4 @@
-package com.iesvirreymorcillo.appdam2627.Ejercicios.Bloque04
+package com.iesvirreymorcillo.appdam2627.CodigoApuntes.bloque4.Ejercicios
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -26,12 +26,12 @@ import com.iesvirreymorcillo.appdam2627.ui.theme.AppDAM2627Theme
 
 // CON ESTADO
 @Composable
-fun Controles01(modifier: Modifier = Modifier) {
+fun B4Controles01(modifier: Modifier = Modifier) {
     var notificaciones by rememberSaveable { mutableStateOf(true) }
     var aceptadas by rememberSaveable { mutableStateOf(false) }
     var bienvenida by rememberSaveable { mutableStateOf(false) }
 
-    Controles01Content(
+    B4Controles01Content(
         notificaciones = notificaciones,
         aceptadas = aceptadas,
         bienvenida = bienvenida,
@@ -44,7 +44,7 @@ fun Controles01(modifier: Modifier = Modifier) {
 
 // SIN ESTADO
 @Composable
-fun Controles01Content(
+fun B4Controles01Content(
     notificaciones: Boolean,
     aceptadas: Boolean,
     bienvenida: Boolean,
@@ -66,7 +66,7 @@ fun Controles01Content(
             Switch(checked = notificaciones, onCheckedChange = onNotificacionesChange)
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Checkbox(checked = aceptadas, onCheckedChange = onAceptadasChange)
+            Checkbox(checked = aceptadas,onCheckedChange = onAceptadasChange)
             Text("Acepto las condiciones")
         }
         Button(
@@ -87,7 +87,7 @@ fun Controles01Content(
 @Composable
 fun Controles01Preview() {
     AppDAM2627Theme {
-        Controles01Content(
+        B4Controles01Content(
             notificaciones = true, aceptadas = false, bienvenida = false,
             onNotificacionesChange = { }, onAceptadasChange = { }, onContinuar = { }
         )
@@ -98,7 +98,7 @@ fun Controles01Preview() {
 @Composable
 fun Controles01BienvenidaPreview() {
     AppDAM2627Theme {
-        Controles01Content(
+        B4Controles01Content(
             notificaciones = false, aceptadas = true, bienvenida = true,
             onNotificacionesChange = { }, onAceptadasChange = { }, onContinuar = { }
         )

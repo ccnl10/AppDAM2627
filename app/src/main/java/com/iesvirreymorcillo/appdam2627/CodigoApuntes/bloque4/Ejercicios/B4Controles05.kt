@@ -27,14 +27,14 @@ import kotlin.math.roundToInt
 
 // CON ESTADO: el único estado es la carga del slider
 @Composable
-fun Controles05(modifier: Modifier = Modifier) {
+fun B4Controles05(modifier: Modifier = Modifier) {
     var carga by rememberSaveable { mutableStateOf(50f) }
-    Controles05Content(carga = carga, onCargaChange = { carga = it }, modifier = modifier)
+    B4Controles05Content(carga = carga, onCargaChange = { carga = it }, modifier = modifier)
 }
 
 // SIN ESTADO
 @Composable
-fun Controles05Content(
+fun B4Controles05Content(
     carga: Float,
     onCargaChange: (Float) -> Unit,
     modifier: Modifier = Modifier
@@ -73,6 +73,6 @@ fun Controles05Content(
 @Composable
 fun Controles05Preview() {
     AppDAM2627Theme {
-        Controles05Content(carga = 15f, onCargaChange = { })
+        B4Controles05Content(carga = 15f, onCargaChange = { })
     }
 }

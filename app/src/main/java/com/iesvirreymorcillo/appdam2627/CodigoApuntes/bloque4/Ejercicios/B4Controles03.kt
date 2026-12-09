@@ -23,9 +23,9 @@ import kotlin.math.roundToInt
 
 // CON ESTADO
 @Composable
-fun Controles03(modifier: Modifier = Modifier) {
+fun B4Controles03(modifier: Modifier = Modifier) {
     var tamano by rememberSaveable { mutableStateOf(20f) }
-    Controles03Content(
+    B4Controles03Content(
         tamano = tamano,
         onTamanoChange = { tamano = it },
         onRestablecer = { tamano = 20f },
@@ -35,7 +35,7 @@ fun Controles03(modifier: Modifier = Modifier) {
 
 // SIN ESTADO
 @Composable
-fun Controles03Content(
+fun B4Controles03Content(
     tamano: Float,
     onTamanoChange: (Float) -> Unit,
     onRestablecer: () -> Unit,
@@ -61,6 +61,6 @@ fun Controles03Content(
 @Composable
 fun Controles03Preview() {
     AppDAM2627Theme {
-        Controles03Content(tamano = 30f, onTamanoChange = { }, onRestablecer = { })
+        B4Controles03Content(tamano = 30f, onTamanoChange = { }, onRestablecer = { })
     }
 }

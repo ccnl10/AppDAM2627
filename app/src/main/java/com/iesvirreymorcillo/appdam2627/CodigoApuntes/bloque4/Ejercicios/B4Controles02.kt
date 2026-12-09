@@ -15,20 +15,21 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.iesvirreymorcillo.appdam2627.CodigoApuntes.bloque4.CheckboxRow
 import com.iesvirreymorcillo.appdam2627.ui.theme.AppDAM2627Theme
 
-// Ejercicio 4.2 · Pedido de café (usa RadioGroup y CheckboxRow de Components.kt)
+// Ejercicio 4.2 · Pedido de café (usa RadioGroup y CheckboxRow)
 // Las dos llevan la lambda como último parámetro, así que se llaman con lambda final
 
 // CON ESTADO
 @Composable
-fun Controles02(modifier: Modifier = Modifier) {
+fun B4Controles02(modifier: Modifier = Modifier) {
     var tamano by rememberSaveable { mutableStateOf("Mediano") }
     var leche by rememberSaveable { mutableStateOf("Entera") }
     var azucar by rememberSaveable { mutableStateOf(false) }
     var dobleCafe by rememberSaveable { mutableStateOf(false) }
 
-    Controles02Content(
+    B4Controles02Content(
         tamano = tamano,
         leche = leche,
         azucar = azucar,
@@ -43,7 +44,7 @@ fun Controles02(modifier: Modifier = Modifier) {
 
 // SIN ESTADO
 @Composable
-fun Controles02Content(
+fun B4Controles02Content(
     tamano: String,
     leche: String,
     azucar: Boolean,
@@ -69,10 +70,10 @@ fun Controles02Content(
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         Text("Tamaño", fontWeight = FontWeight.Bold)
-        RadioGroup(listOf("Pequeño", "Mediano", "Grande"), tamano) { onTamanoChange(it) }
+        B4RadioGroup(listOf("Pequeño", "Mediano", "Grande"), tamano) { onTamanoChange(it) }
 
         Text("Leche", fontWeight = FontWeight.Bold)
-        RadioGroup(listOf("Entera", "Desnatada", "Avena"), leche) { onLecheChange(it) }
+        B4RadioGroup(listOf("Entera", "Desnatada", "Avena"), leche) { onLecheChange(it) }
 
         Text("Extras", fontWeight = FontWeight.Bold)
         CheckboxRow("Azúcar", azucar) { onAzucarChange(it) }
@@ -87,7 +88,7 @@ fun Controles02Content(
 @Composable
 fun Controles02Preview() {
     AppDAM2627Theme {
-        Controles02Content(
+        B4Controles02Content(
             tamano = "Mediano", leche = "Avena", azucar = true, dobleCafe = false,
             onTamanoChange = { }, onLecheChange = { }, onAzucarChange = { }, onDobleCafeChange = { }
         )

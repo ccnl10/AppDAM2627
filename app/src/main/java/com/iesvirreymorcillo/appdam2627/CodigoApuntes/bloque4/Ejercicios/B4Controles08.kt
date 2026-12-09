@@ -27,18 +27,18 @@ import com.iesvirreymorcillo.appdam2627.ui.theme.AppDAM2627Theme
 import kotlin.math.roundToInt
 
 // Ejercicio 4.8 · Pantalla de ajustes ampliada
-// (usa RadioGroup, CheckboxRow y ConfirmDialog de Components.kt)
+// (usa RadioGroup, CheckboxRow y ConfirmDialog)
 
 // CON ESTADO
 @Composable
-fun Controles08(modifier: Modifier = Modifier) {
+fun B4Controles08(modifier: Modifier = Modifier) {
     var notificaciones by rememberSaveable { mutableStateOf(true) }
     var tema by rememberSaveable { mutableStateOf("Automático") }
     var volumen by rememberSaveable { mutableStateOf(5f) }
     var mostrarConsejos by rememberSaveable { mutableStateOf(true) }      // (1) nuevo ajuste
     var mostrarRestablecer by rememberSaveable { mutableStateOf(false) }
 
-    Controles08Content(
+    B4Controles08Content(
         notificaciones = notificaciones,
         tema = tema,
         volumen = volumen,
@@ -52,7 +52,7 @@ fun Controles08(modifier: Modifier = Modifier) {
     )
 
     if (mostrarRestablecer) {
-        ConfirmDialog(
+        B4ConfirmDialog(
             title = "Restablecer ajustes",
             message = "Todos los ajustes volverán a sus valores por defecto.",
             onConfirm = {
@@ -69,7 +69,7 @@ fun Controles08(modifier: Modifier = Modifier) {
 
 // SIN ESTADO
 @Composable
-fun Controles08Content(
+fun B4Controles08Content(
     notificaciones: Boolean,
     tema: String,
     volumen: Float,
@@ -102,7 +102,7 @@ fun Controles08Content(
 
             HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
             Text("Tema", fontWeight = FontWeight.Bold)
-            RadioGroup(listOf("Claro", "Oscuro", "Automático"), tema) { onTemaChange(it) }
+            B4RadioGroup(listOf("Claro", "Oscuro", "Automático"), tema) { onTemaChange(it) }
 
             HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
             Text("Volumen: ${volumen.roundToInt()}", fontWeight = FontWeight.Bold)
@@ -115,7 +115,7 @@ fun Controles08Content(
             )
 
             HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
-            CheckboxRow("Mostrar consejos", mostrarConsejos) { onMostrarConsejosChange(it) }
+            B4CheckboxRow("Mostrar consejos", mostrarConsejos) { onMostrarConsejosChange(it) }
 
             Button(onClick = onRestablecerClick, modifier = Modifier.fillMaxWidth()) {
                 Text("Restablecer")
@@ -130,7 +130,7 @@ fun Controles08Content(
 @Composable
 fun Controles08Preview() {
     AppDAM2627Theme {
-        Controles08Content(
+        B4Controles08Content(
             notificaciones = true, tema = "Oscuro", volumen = 7f, mostrarConsejos = true,
             onNotificacionesChange = { }, onTemaChange = { }, onVolumenChange = { },
             onMostrarConsejosChange = { }, onRestablecerClick = { }
@@ -142,7 +142,7 @@ fun Controles08Preview() {
 @Composable
 fun Controles08DesactivadoPreview() {
     AppDAM2627Theme {
-        Controles08Content(
+        B4Controles08Content(
             notificaciones = false, tema = "Claro", volumen = 3f, mostrarConsejos = false,
             onNotificacionesChange = { }, onTemaChange = { }, onVolumenChange = { },
             onMostrarConsejosChange = { }, onRestablecerClick = { }

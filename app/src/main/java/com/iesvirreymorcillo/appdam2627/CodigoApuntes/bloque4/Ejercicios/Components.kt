@@ -22,7 +22,7 @@ import androidx.compose.ui.unit.dp
 //   CheckboxRow("Azúcar", azucar) { azucar = it }
 
 @Composable
-fun CheckboxRow(
+fun B4CheckboxRow(
     text: String,
     checked: Boolean,
     modifier: Modifier = Modifier,
@@ -38,7 +38,7 @@ fun CheckboxRow(
 }
 
 @Composable
-fun RadioGroup(
+fun B4RadioGroup(
     options: List<String>,
     selected: String,
     modifier: Modifier = Modifier,
@@ -64,7 +64,7 @@ fun RadioGroup(
 }
 
 @Composable
-fun ConfirmDialog(
+fun B4ConfirmDialog(
     title: String,
     message: String,
     onConfirm: () -> Unit,
